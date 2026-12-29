@@ -1,0 +1,24 @@
+{
+  "name": "geode-carillon",
+  "version": "1.0.0",
+  "description": "A physics puzzle game featuring magnetic crane mechanics and procedural crystal carillon acoustics.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "check": "node --test tests/levels-schema.test.js tests/integration.test.js"
+  },
+  "keywords": [
+    "game",
+    "physics-puzzle",
+    "magnetic-crane",
+    "canvas",
+    "web-audio",
+    "carillon"
+  ],
+  "author": "Thithanya RP",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
